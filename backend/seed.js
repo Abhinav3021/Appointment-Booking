@@ -18,7 +18,7 @@ const seedData = async () => {
             await User.create({
                 name: 'Admin User',
                 email: process.env.ADMIN_EMAIL,
-                password: hashedPassword,
+                password: process.env.ADMIN_PASSWORD,
                 role: 'admin',
             });
             console.log('Admin user seeded successfully');
